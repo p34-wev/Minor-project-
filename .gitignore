@@ -1,0 +1,26 @@
+# Compiled class files
+out/
+*.class
+/src/oracleJdk-27/
+/dist/
+*.zip
+.vscode/
+
+# Log and temp files
+*.txt
+*.log
+errout.txt
+compile_log.txt
+compile_err.txt
+javacheck.txt
+git_check.txt
+out3.txt
+shortcut_log.txt
+
+# PowerShell scripts (internal use)
+create_shortcut.ps1
+compile.ps1
+
+# OS files
+.DS_Store
+Thumbs.db
