@@ -107,3 +107,14 @@ PasswordGeneratorV2/
 
 - Priyanshi Srivastava — [p34-wev](https://github.com/p34-wev)
 - Nandini Upadhyay — [nandinupadhyay](https://github.com/nandinupadhyay)
+
+## Project Objective
+
+This BCA minor project applies Java programming to a practical desktop application and provides experience with Swing GUI development, event handling, and application logic.
+
+## Learning Outcomes
+
+- Java programming fundamentals
+- Creating graphical interfaces with Java Swing
+- Handling user interactions and events
+- Developing desktop applications collaboratively
