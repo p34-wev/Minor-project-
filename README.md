@@ -30,6 +30,14 @@ The screenshots show the app's main password-generation window:
 - **Light Mode / Dark Mode** — Switches the appearance of the window.
 - **Install** — In the Windows package, installs the app for the current user and creates a desktop shortcut.
 
+## 🖼️ Screenshots
+
+The generated passwords and session-history entries are redacted in these screenshots for privacy.
+
+![Password Generator main window](screenshots/password-generator-window.png)
+
+![Password Generator showing a longer password and session history](screenshots/password-generator-history.png)
+
 ## 🖥️ Requirements
 
 - To run the JAR or compile from source: **JDK 11 or above**
