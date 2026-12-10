@@ -13,6 +13,23 @@ A **secure, feature-rich password generator** built with Java Swing for a Semest
 - Exclude confusing characters (O, 0, l, 1, I)
 - Runs fully **offline** — breach check is skipped gracefully if no internet
 
+## 🧭 Main Window Guide
+
+The screenshots show the app's main password-generation window:
+
+- **Password Length** — Set a length from 4 to 64 characters with the slider or its number field.
+- **Character options** — Choose uppercase letters, lowercase letters, numbers, and special characters. The generator includes at least one character from each selected category.
+- **Exclude confusing characters** — Omits `O`, `0`, `l`, `1`, and `I` to make passwords easier to read.
+- **Generate** — Creates a password using the selected length and character options.
+- **Copy** — Copies the generated password to the clipboard.
+- **Hide / Show** — Hides or reveals the generated password.
+- **Reset** — Restores the controls and display to their initial state.
+- **Strength** — Shows an estimated strength level and entropy in bits for the generated password.
+- **Breach status** — Reports whether the password was found in known breach data. The check uses Have I Been Pwned's k-anonymity method; the full password is not sent. If offline, generation still works and the breach check is skipped.
+- **Session History** — Displays up to the last five generated passwords for the current session only; history is not saved and is cleared when the app closes.
+- **Light Mode / Dark Mode** — Switches the appearance of the window.
+- **Install** — In the Windows package, installs the app for the current user and creates a desktop shortcut.
+
 ## 🖥️ Requirements
 
 - To run the JAR or compile from source: **JDK 11 or above**
