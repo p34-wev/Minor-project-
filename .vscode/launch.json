@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "▶ Run Password Generator",
+      "request": "launch",
+      "mainClass": "Main",
+      "classPaths": [
+        "${workspaceFolder}/out"
+      ],
+      "sourcePaths": [
+        "${workspaceFolder}/src"
+      ],
+      "preLaunchTask": "Java: Compile All",
+      "console": "internalConsole",
+      "javaExec": "${workspaceFolder}/src/oracleJdk-27/bin/java.exe"
+    },
+    {
+      "type": "java",
+      "name": "🐛 Debug Password Generator",
+      "request": "launch",
+      "mainClass": "Main",
+      "classPaths": [
+        "${workspaceFolder}/out"
+      ],
+      "sourcePaths": [
+        "${workspaceFolder}/src"
+      ],
+      "preLaunchTask": "Java: Compile All",
+      "console": "internalConsole",
+      "stopOnEntry": false,
+      "javaExec": "${workspaceFolder}/src/oracleJdk-27/bin/java.exe"
+    },
+    {
+      "type": "java",
+      "name": "📦 Run from JAR",
+      "request": "launch",
+      "mainClass": "Main",
+      "classPaths": [
+        "${workspaceFolder}/PasswordGeneratorV2.jar"
+      ],
+      "console": "internalConsole",
+      "javaExec": "${workspaceFolder}/src/oracleJdk-27/bin/java.exe"
+    }
+  ]
+}
