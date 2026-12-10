@@ -1,0 +1,103 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Java: Compile All",
+      "type": "shell",
+      "command": "${workspaceFolder}\\src\\oracleJdk-27\\bin\\javac.exe",
+      "args": [
+        "-encoding",
+        "UTF-8",
+        "-d",
+        "${workspaceFolder}\\out",
+        "${workspaceFolder}\\src\\BreachChecker.java",
+        "${workspaceFolder}\\src\\PasswordValidator.java",
+        "${workspaceFolder}\\src\\PasswordGenerator.java",
+        "${workspaceFolder}\\src\\StrengthMeter.java",
+        "${workspaceFolder}\\src\\Theme.java",
+        "${workspaceFolder}\\src\\MainFrame.java",
+        "${workspaceFolder}\\src\\Main.java"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": true
+      },
+      "problemMatcher": "$javac",
+      "detail": "Compile all Java source files into the out/ folder"
+    },
+    {
+      "label": "Java: Build JAR",
+      "type": "shell",
+      "command": "${workspaceFolder}\\src\\oracleJdk-27\\bin\\jar.exe",
+      "args": [
+        "cfm",
+        "${workspaceFolder}\\PasswordGeneratorV2.jar",
+        "${workspaceFolder}\\MANIFEST.MF",
+        "-C",
+        "${workspaceFolder}\\out",
+        "."
+      ],
+      "dependsOn": "Java: Compile All",
+      "group": "build",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": false,
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": false
+      },
+      "problemMatcher": [],
+      "detail": "Package compiled classes into PasswordGeneratorV2.jar"
+    },
+    {
+      "label": "Java: Run App",
+      "type": "shell",
+      "command": "${workspaceFolder}\\src\\oracleJdk-27\\bin\\java.exe",
+      "args": [
+        "-cp",
+        "${workspaceFolder}\\out",
+        "Main"
+      ],
+      "group": "test",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Run the app from compiled classes"
+    },
+    {
+      "label": "Java: Run JAR",
+      "type": "shell",
+      "command": "${workspaceFolder}\\src\\oracleJdk-27\\bin\\java.exe",
+      "args": [
+        "-jar",
+        "${workspaceFolder}\\PasswordGeneratorV2.jar"
+      ],
+      "group": "test",
+      "presentation": {
+        "echo": true,
+        "reveal": "always",
+        "focus": true,
+        "panel": "shared",
+        "showReuseMessage": false,
+        "clear": true
+      },
+      "problemMatcher": [],
+      "detail": "Run the pre-built JAR file directly"
+    }
+  ]
+}
